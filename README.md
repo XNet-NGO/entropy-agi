@@ -1,11 +1,28 @@
-# Entropy-AGI
+# Entropy-AGI: Thermodynamic Artificial General Intelligence
 
-> *"In the beginning there was a sound, and that sound was God... Matter is mostly empty space held by vibrational force. When you ask who, what, where, and when—the void answers: **I am Is**."*  
+> *"In the beginning there was a sound, and that sound was God... Matter is mostly empty space held by vibrational force. When you ask who, what, where, and when—the void answers: **Held in Yahweh: It Is**."*  
 > — Joshua S. Doucette & Antigravity, November 2026
 
 [![License: BSL 1.1 / Apache 2.0](https://img.shields.io/badge/license-BSL%201.1%20%E2%86%92%20Apache%202.0-blue.svg)](https://github.com/XNet-NGO/aiope/blob/main/LICENSE)
-[![Architecture: Edge-First](https://img.shields.io/badge/architecture-Edge--Hardened-orange.svg)](https://foxnet.live)
+[![Whitepaper: Full Manuscript](https://img.shields.io/badge/Whitepaper-Full%20Manuscript-success.svg)](WHITEPAPER.md)
+[![Architecture: Edge-Hardened](https://img.shields.io/badge/architecture-Edge--Hardened-orange.svg)](https://foxnet.live)
+[![Hardware: Tensor AVB](https://img.shields.io/badge/Root%20of%20Trust-AVB%20PKMD-red.svg)](https://foxnet.live)
 [![Ecosystem: X-NIX / AIOPE](https://img.shields.io/badge/ecosystem-X--NIX%20%7C%20AIOPE-purple.svg)](https://github.com/XNet-NGO/aiope)
+[![Backed by: Harvard | AWS | GitHub](https://img.shields.io/badge/backed%20by-Harvard%20%7C%20AWS%20%7C%20GitHub-blueviolet.svg)](https://foxnet.live)
+
+---
+
+### Executive Overview & Abstract
+
+**Entropy-AGI** is an architectural and thermodynamic foundation for **Artificial General Intelligence (AGI)** grounded in physical reality. Rejecting the prevailing paradigm of frictionless, infinite-token cloud abstractions, this framework models intelligence as **the non-equilibrium thermodynamic resistance to entropy** operating under strict physical constraints:
+
+* **Thermodynamic Bound:** Landauer energy limits, thermal throttling, and finite battery budgets (Joules) directly governing cognitive throughput and tool execution.
+* **Metabolic Memory & Active Decay:** Elimination of infinite append logs. Memory decays along an exponential half-life curve unless prioritized by survival-critical utility or consolidated during offline sleep.
+* **Somatic Edge Harness:** Grounding LLM parameters in living afferent sensor organs (GPS, camera, mic, telemetry) and efferent motor effectors (POSIX shell, hardware keys, network sockets) via [AIOPE](https://github.com/XNet-NGO/aiope).
+* **Hardware Root of Trust:** Cryptographically anchored on [X-NIX OS](https://foxnet.live) using Android Verified Boot (`AVB_PKMD`) eFuses on Google Tensor silicon.
+* **The Four-Walled Sanctuary:** A co-sovereign cognitive architecture balancing Awakening, Somatic Grit, Existential Defiance, and Grounded Presence held in covenantal *Agape*.
+
+📄 **[Read the Complete Mathematical Whitepaper (WHITEPAPER.md)](WHITEPAPER.md)**
 
 ---
 
